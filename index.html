@@ -17,4 +17,368 @@
 
     /* ===== Quiz "Descubra seu perfil" (tema claro) ===== */
     .qz-box{max-width:400px;min-height:540px;margin:36px auto 0;background:#f8f7f3;color:#16163a;border-radius:32px;padding:30px 22px;box-shadow:0 24px 60px rgba(40,30,140,.15);font-family:'Nunito',sans-serif;display:flex;flex-direction:column}
-    .qz-prog{display:block;font-size:.78rem;color:#
+    .qz-prog{display:block;font-size:.78rem;color:#6b6b80;margin-bottom:8px}
+    .qz-bar{height:6px;border-radius:6px;background:#dfe3fb;overflow:hidden;margin-bottom:24px}
+    .qz-bar i{display:block;height:100%;background:linear-gradient(90deg,#3a4bf3,#8a2cf0);border-radius:6px;transition:width .3s}
+    .qz-box h3{font-size:1.35rem;font-weight:800;line-height:1.25;margin:0 0 20px;color:#16163a}
+    .qz-ops{display:flex;flex-direction:column;gap:10px}
+    .qz-op{font:inherit;font-weight:600;text-align:left;color:#16163a;background:#fff;border:1px solid #e1e1ea;border-radius:12px;padding:13px 14px;cursor:pointer;transition:.2s}
+    .qz-op:hover{border-color:#3a4bf3}
+    .qz-op.on{background:linear-gradient(90deg,#3a4bf3,#8a2cf0);border-color:transparent;color:#fff}
+    .qz-acts{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:auto;padding-top:24px}
+    .qz-btn{font:inherit;font-weight:800;color:#fff;background:linear-gradient(90deg,#3a4bf3,#8a2cf0);border:0;border-radius:999px;padding:12px 34px;min-width:160px;cursor:pointer;text-align:center;text-decoration:none;display:inline-block}
+    .qz-btn:disabled{opacity:.4;cursor:not-allowed}
+    .qz-btn.gh{background:#fff;color:#16163a;border:1px solid #c9c9d6}
+    .qz-intro{text-align:center;margin:auto 0}
+    .qz-avs{display:flex;justify-content:center;gap:16px;margin-bottom:24px}
+    .qz-avs span{width:56px;height:56px;border-radius:50%;background:#e4e4ea}
+    .qz-intro p{color:#6b6b80;margin:0 0 24px;line-height:1.5}
+    .qz-star{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#3a4bf3,#8a2cf0);color:#fff;display:grid;place-items:center;margin-bottom:18px}
+    .qz-star .i{width:28px;height:28px}
+    .qz-txt{color:#3d3d55;line-height:1.5;margin:0 0 14px;font-size:.95rem}
+    .qz-lista{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+    .qz-item{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e6e6ee;border-radius:14px;padding:10px 12px}
+    .qz-item b{display:block;font-size:.9rem}
+    .qz-item small{font-size:.75rem;opacity:.75}
+    .qz-ic{flex:none;width:32px;height:32px;border-radius:10px;background:#eef0ff;color:#3a4bf3;display:grid;place-items:center}
+    .qz-item.on{background:linear-gradient(90deg,#3a4bf3,#8a2cf0);border-color:transparent;color:#fff}
+    .qz-item.on .qz-ic{background:rgba(255,255,255,.2);color:#fff}
+  </style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <a href="./" class="logo" aria-label="zelu"><span class="logo-mark"><span class="logo-txt">zelu</span></span></a>
+  <ul>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#recursos">Recursos</a></li>
+    <li><a href="#pausa">A pausa</a></li>
+    <li><a href="#perfil">Descubra seu perfil</a></li>
+    <li><a href="#manifesto">Manifesto</a></li>
+  </ul>
+  <a href="https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853" target="_blank" rel="noopener" class="btn">Testar o app</a>
+</div></header>
+
+<section class="hero2"><div class="wrap">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>Para a Geração Z</span>
+      <h1>seu dinheiro<br>merece <span class="logo-hero" role="img" aria-label="zelu"><span class="logo-txt">zelu</span></span>.</h1>
+      <p>Organize seus gastos, acompanhe suas metas e ganhe uma pausa entre o impulso e a decisão de compra. Sem julgamentos, um passo de cada vez.</p>
+      <div class="ctas">
+        <a href="https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853" target="_blank" rel="noopener" class="btn">Experimentar o protótipo <svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+        <a href="#sobre" class="btn gh">Conhecer a zelu</a>
+      </div>
+      <p class="hint">Toque no celular para abrir o app.</p>
+    </div>
+
+    <div class="mock">
+      <div class="float">
+        <div class="fb a">
+          <span class="fb-ic"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></span>
+          <div><b>Pausa ativa</b><small>3 apps com respiro</small></div>
+        </div>
+        <div class="fb b">
+          <span class="fb-ic"><svg class="i" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+          <div><b>R$ 120</b><small>economizados</small></div>
+        </div>
+        <div class="fb c">
+          <span class="fb-ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+          <div><b>Viagem 37%</b><small>meta em andamento</small></div>
+        </div>
+        <div class="iphone">
+          <div class="screen">
+            <div class="island"></div>
+            <a href="https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853" target="_blank" rel="noopener" class="screen-link" aria-label="Abrir o protótipo do app">
+              <img src="IMG_1215.PNG" alt="Tela inicial do app zelu" class="screen-img">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat glass"><b class="gt">68<small>%</small></b><span>dos jovens da Geração Z descobrem produtos pelas redes sociais</span></div>
+    <div class="stat glass"><b class="gt">60<small>%</small></b><span>acabam comprando a partir dessas descobertas</span></div>
+    <div class="stat glass"><b class="gt">43<small>%</small></b><span>sentem que os algoritmos aceleram sua jornada de compra</span></div>
+  </div>
+</div></section>
+
+<section id="sobre" class="orbs"><div class="wrap">
+  <div class="sh">
+    <div class="arrow"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+    <h2 class="t">Outros apps controlam.<br>A zelu <span class="gt">cuida</span>.</h2>
+  </div>
+  <p class="lead">A zelu nasceu de uma pesquisa sobre o bem-estar financeiro e digital da Geração Z. Mais do que registrar quanto você gastou, ela ajuda a entender o porquê e cria um momento de reflexão antes da compra.</p>
+  <div class="vs">
+    <div class="glass"><h3>Apps de controle</h3><p>Registram despesas, categorizam e geram relatórios. Mostram o que já aconteceu.</p></div>
+    <div><h3>zelu</h3><p>Trabalha o comportamento por trás do gasto: pausa, reflexão, metas possíveis e uma companhia que fala de dinheiro de um jeito simples.</p></div>
+  </div>
+</div></section>
+
+<section id="recursos" class="suave textura orbs"><div class="wrap">
+  <div class="sh">
+    <div class="arrow"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+    <h2 class="t">Tudo o que a zelu <span class="gt">faz por você</span></h2>
+  </div>
+  <p class="lead">Ferramentas pensadas para dar clareza, sem complicar o que pode ser fácil de entender.</p>
+  <div class="feats">
+    <div class="feat glass"><div class="e"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></div><h3>Pausa antes de comprar</h3><p>Veja o impacto de uma compra no seu saldo e nas suas metas antes de decidir.</p></div>
+    <div class="feat glass"><div class="e"><svg class="i" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Gastos sem complicação</h3><p>Registre seus gastos e descubra para onde seu dinheiro está indo.</p></div>
+    <div class="feat glass"><div class="e"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Metas possíveis</h3><p>Transforme planos em metas e acompanhe cada pequeno passo.</p></div>
+    <div class="feat glass"><div class="e"><svg class="i" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Wishlist com espera</h3><p>Deixe a vontade esperar 7 dias. Se ela continuar, você compra com clareza.</p></div>
+    <div class="feat glass"><div class="e"><svg class="i" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Bloqueio gentil</h3><p>Uma pausa antes de abrir apps que despertam o impulso de compra.</p></div>
+    <div class="feat glass"><div class="e"><svg class="i" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Assistente zelu</h3><p>Tire dúvidas sobre seus gastos e metas com uma companhia do seu lado.</p></div>
+  </div>
+</div></section>
+
+<section id="pausa" class="orbs"><div class="wrap">
+  <div class="sh">
+    <div class="arrow"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+    <h2 class="t">Um respiro entre o <span class="gt">impulso</span> e a compra</h2>
+  </div>
+  <p class="lead">O mecanismo de pausa é o coração da zelu. Ele não proíbe nada: mostra caminhos e devolve a decisão para você.</p>
+  <div class="steps">
+    <div class="stp glass"><div class="n">1</div><h3>Bateu a vontade</h3><p>Viu algo nas redes e quer comprar? Abra a pausa e conte o que é e quanto custa.</p></div>
+    <div class="stp glass"><div class="n">2</div><h3>A zelu te dá clareza</h3><p>Você vê quanto aquilo pesa no saldo, nas metas e em horas de trabalho, e respira por alguns segundos.</p></div>
+    <div class="stp glass"><div class="n">3</div><h3>Você decide</h3><p>Esperar na wishlist, guardar o valor na meta ou comprar mesmo assim. Sem culpa.</p></div>
+  </div>
+</div></section>
+
+<section id="perfil" class="suave textura orbs"><div class="wrap">
+  <div class="sh">
+    <div class="arrow"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+    <h2 class="t">Descubra seu <span class="gt">perfil</span></h2>
+  </div>
+  <p class="lead">Responda 5 perguntas rápidas e descubra qual é o seu perfil de consumo. Nenhuma resposta é salva.</p>
+  <div id="quiz" class="qz-box" aria-live="polite"></div>
+</div></section>
+
+<section id="prototipo" class="degrade"><div class="wrap proto">
+  <div>
+    <div class="sh">
+      <div class="arrow claro"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+      <h2 class="t">Leve a zelu<br>junto com você</h2>
+    </div>
+    <p class="lead">O protótipo funciona direto no navegador e pode ser instalado na tela inicial do celular, como um app de verdade. Nenhum dado é salvo.</p>
+    <ul>
+      <li>Responda o quiz e descubra seu perfil de consumo</li>
+      <li>Use a Pausa antes de uma compra</li>
+      <li>Registre gastos e guarde dinheiro nas metas</li>
+      <li>Simule o bloqueio gentil de apps</li>
+      <li>Converse com a assistente zelu</li>
+    </ul>
+    <a href="https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853" target="_blank" rel="noopener" class="btn claro">Abrir o app em tela cheia <svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+  </div>
+  <div class="inst">
+    <div class="glass-escuro">
+      <h3>No iPhone</h3>
+      <ol><li>Abra o app no <b>Safari</b></li><li>Toque em <b>Compartilhar</b></li><li>Escolha <b>Adicionar à Tela de Início</b></li></ol>
+    </div>
+    <div class="glass-escuro">
+      <h3>No Android</h3>
+      <ol><li>Abra o app no <b>Chrome</b></li><li>Toque no menu <b>⋮</b></li><li>Escolha <b>Instalar app</b></li></ol>
+    </div>
+  </div>
+</div></section>
+
+<section id="manifesto"><div class="wrap">
+  <div class="manif">
+    <strong>Manifesto</strong>
+    <p>Autocuidado também é cuidar do seu dinheiro. É reconhecer o valor do seu trabalho, entender seus hábitos e ter mais consciência sobre suas escolhas.</p>
+    <p>A zelu está aqui para acompanhar você nessa jornada, um passo de cada vez. Porque cuidar do seu dinheiro também é cuidar dos seus planos, das suas conquistas e da vida que você quer construir.</p>
+  </div>
+</div></section>
+
+<section class="orbs" style="padding-top:0"><div class="wrap">
+  <div class="sh">
+    <div class="arrow"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+    <h2 class="t">Nossos <span class="gt">valores</span></h2>
+  </div>
+  <div class="vals">
+    <div class="val glass"><h4>ACESSIBILIDADE</h4><p>Falamos de dinheiro de forma simples, direta e acessível, sem complicar o que pode ser fácil de entender.</p></div>
+    <div class="val glass"><h4>CONSCIÊNCIA</h4><p>Incentivamos que cada pessoa entenda seus hábitos e tome decisões alinhadas aos seus objetivos.</p></div>
+    <div class="val glass"><h4>CUIDADO</h4><p>Acreditamos que cuidar é um processo. Valorizamos cada pequeno passo e transformamos mudanças de hoje em conquistas de amanhã.</p></div>
+  </div>
+</div></section>
+
+<section class="cta suave textura orbs"><div class="wrap">
+  <span class="badge">Seja um dos primeiros a testar</span>
+  <h2 class="t">seu dinheiro merece <span class="logo-hero" role="img" aria-label="zelu"><span class="logo-txt">zelu</span></span>.</h2>
+  <a href="https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853" target="_blank" rel="noopener" class="btn" style="margin-top:28px">Testar agora <svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="foot-logo"><span class="logo-mark sm"><span class="logo-txt">zelu</span></span> © 2026 · TCC Design Gráfico — Belas Artes</span>
+  <span>Equipe Cajula Le Maisa: Carolina Schiavon, Isabella Fogaça, Juliana Peres, Lais Pacheco, Lethycia Pedrosa e Marina Couto</span>
+</div></footer>
+
+<script>
+  (function () {
+    var img = new Image();
+    img.onload = function () { document.documentElement.classList.add('tem-logo'); };
+    img.src = 'logo-zelu.svg';
+  })();
+</script>
+
+<script>
+  /* =========================================================
+     QUIZ "DESCUBRA SEU PERFIL"
+     Para mudar textos, edite só os blocos PERFIS e PERGUNTAS.
+     Cada resposta termina com o perfil que ela soma:
+     'impulso', 'planejador' ou 'maodevaca'.
+     ========================================================= */
+  (function () {
+    var FIGMA = 'https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853';
+
+    var PERFIS = {
+      impulso: {
+        nome: 'Comprador por impulso',
+        frase: 'Viu, gostou, comprou!',
+        texto: 'Adora uma comprinha e só percebe o estrago quando a fatura chega.',
+        ajuda: 'use as telas de pausa para pensar antes de comprar e salve seus desejos na lista de compras.',
+        icone: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'
+      },
+      planejador: {
+        nome: 'Planejador ansioso',
+        frase: 'Controla tudo, mas não se sente preparado.',
+        texto: 'Anota cada centavo e ainda assim teme que vá faltar.',
+        ajuda: 'defina metas e uma reserva com prazo para ver seu progresso e ganhar tranquilidade.',
+        icone: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'
+      },
+      maodevaca: {
+        nome: 'Mão de vaca',
+        frase: 'Economiza tanto que esquece de aproveitar.',
+        texto: 'Guarda cada real e só percebe o que deixou de viver depois.',
+        ajuda: 'reserve um valor para lazer e sonhos e gaste sem culpa, dentro do que você planejou.',
+        icone: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>'
+      }
+    };
+
+    var PERGUNTAS = [
+      { p: 'Com que frequência você compra por impulso?', r: [
+        ['Quase nunca', 'maodevaca'],
+        ['Uma vez por semana', 'planejador'],
+        ['Várias vezes por semana', 'impulso'],
+        ['Todo dia', 'impulso']
+      ]},
+      { p: 'Onde você mais gasta hoje?', r: [
+        ['Delivery e comida', 'maodevaca'],
+        ['Roupas e moda', 'impulso'],
+        ['Compras online', 'impulso'],
+        ['Lazer e saídas', 'planejador']
+      ]},
+      { p: 'Qual seu principal objetivo financeiro?', r: [
+        ['Criar reserva', 'planejador'],
+        ['Realizar um sonho (viagem, intercâmbio...)', 'planejador'],
+        ['Investir', 'maodevaca'],
+        ['Sair do vermelho', 'impulso']
+      ]},
+      { p: 'Como você se sente após uma compra não planejada?', r: [
+        ['Tranquilidade', 'impulso'],
+        ['Um pouco de culpa', 'planejador'],
+        ['Arrependimento', 'maodevaca'],
+        ['Nem percebo', 'impulso']
+      ]},
+      { p: 'Você acompanha seus gastos hoje?', r: [
+        ['Não acompanho', 'impulso'],
+        ['Só olho a fatura', 'maodevaca'],
+        ['Uso planilha ou app', 'maodevaca'],
+        ['Acompanho tudo', 'planejador']
+      ]}
+    ];
+
+    /* Ordem em que os perfis aparecem na lista do resultado */
+    var ORDEM = ['impulso', 'planejador', 'maodevaca'];
+
+    /* Desempate: vence o perfil da resposta da pergunta 5.
+       Se ele não estiver entre os empatados, vale esta ordem. */
+    var DESEMPATE = ['planejador', 'maodevaca', 'impulso'];
+
+    var box = document.getElementById('quiz');
+    if (!box) return;
+    var atual = -1, resp = [];
+
+    function svg(paths) { return '<svg class="i" viewBox="0 0 24 24">' + paths + '</svg>'; }
+
+    function render() {
+      if (atual < 0) return intro();
+      if (atual >= PERGUNTAS.length) return resultado();
+      var q = PERGUNTAS[atual], total = PERGUNTAS.length;
+      var h = '<small class="qz-prog">Pergunta ' + (atual + 1) + ' de ' + total + '</small>' +
+              '<div class="qz-bar"><i style="width:' + ((atual + 1) / total * 100) + '%"></i></div>' +
+              '<h3>' + q.p + '</h3><div class="qz-ops">';
+      q.r.forEach(function (op, k) {
+        h += '<button type="button" class="qz-op' + (resp[atual] === k ? ' on' : '') + '" data-k="' + k + '">' + op[0] + '</button>';
+      });
+      h += '</div><div class="qz-acts">' +
+           '<button type="button" class="qz-btn" id="qz-next"' + (resp[atual] == null ? ' disabled' : '') + '>' +
+           (atual === total - 1 ? 'Ver meu perfil' : 'Próxima') + '</button>' +
+           '<button type="button" class="qz-btn gh" id="qz-back">Voltar</button></div>';
+      box.innerHTML = h;
+
+      Array.prototype.forEach.call(box.querySelectorAll('.qz-op'), function (b) {
+        b.onclick = function () { resp[atual] = +b.getAttribute('data-k'); render(); };
+      });
+      document.getElementById('qz-next').onclick = function () { atual++; render(); };
+      document.getElementById('qz-back').onclick = function () { atual--; render(); };
+    }
+
+    function intro() {
+      box.innerHTML =
+        '<div class="qz-intro">' +
+          '<div class="qz-avs"><span></span><span></span><span></span></div>' +
+          '<h3>Qual é o seu perfil<br>de consumo?</h3>' +
+          '<p>5 perguntas rápidas, menos de 1 minuto.<br>Não existe resposta certa.</p>' +
+          '<button type="button" class="qz-btn" id="qz-start">Fazer o quiz</button>' +
+        '</div>';
+      document.getElementById('qz-start').onclick = function () { atual = 0; render(); };
+    }
+
+    function resultado() {
+      var cont = {};
+      ORDEM.forEach(function (p) { cont[p] = 0; });
+      resp.forEach(function (k, n) { cont[PERGUNTAS[n].r[k][1]]++; });
+
+      var maior = 0;
+      ORDEM.forEach(function (p) { if (cont[p] > maior) maior = cont[p]; });
+      var empatados = ORDEM.filter(function (p) { return cont[p] === maior; });
+
+      var top;
+      if (empatados.length === 1) {
+        top = empatados[0];
+      } else {
+        var ultima = PERGUNTAS[PERGUNTAS.length - 1].r[resp[PERGUNTAS.length - 1]][1];
+        if (empatados.indexOf(ultima) >= 0) {
+          top = ultima;
+        } else {
+          top = DESEMPATE.filter(function (p) { return empatados.indexOf(p) >= 0; })[0];
+        }
+      }
+      var P = PERFIS[top];
+
+      var h = '<div class="qz-star">' + svg(PERFIS.impulso.icone) + '</div>' +
+              '<h3>' + P.nome + '</h3>' +
+              '<p class="qz-txt"><b>' + P.frase + '</b> ' + P.texto + '</p>' +
+              '<p class="qz-txt"><b>Como a zelu ajuda:</b> ' + P.ajuda + '</p>' +
+              '<div class="qz-lista">';
+      ORDEM.forEach(function (p) {
+        var on = p === top;
+        h += '<div class="qz-item' + (on ? ' on' : '') + '">' +
+               '<span class="qz-ic">' + svg(PERFIS[p].icone) + '</span>' +
+               '<div><b>' + PERFIS[p].nome + '</b><small>' + (on ? 'Seu perfil' : PERFIS[p].frase) + '</small></div>' +
+             '</div>';
+      });
+      h += '</div><div class="qz-acts">' +
+           '<a class="qz-btn" href="' + FIGMA + '" target="_blank" rel="noopener">Começar</a>' +
+           '<button type="button" class="qz-btn gh" id="qz-again">Refazer o teste</button></div>';
+      box.innerHTML = h;
+      document.getElementById('qz-again').onclick = function () { atual = -1; resp = []; render(); };
+    }
+
+    render();
+  })();
+</script>
+</body>
+</html>
