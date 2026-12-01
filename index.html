@@ -43,6 +43,29 @@
     .qz-ic{flex:none;width:32px;height:32px;border-radius:10px;background:#eef0ff;color:#3a4bf3;display:grid;place-items:center}
     .qz-item.on{background:linear-gradient(90deg,#3a4bf3,#8a2cf0);border-color:transparent;color:#fff}
     .qz-item.on .qz-ic{background:rgba(255,255,255,.2);color:#fff}
+
+    /* ===== Mercado: Análise de concorrentes ===== */
+    .mk-box{margin-top:36px;background:#fff;border-radius:24px;padding:10px 18px;box-shadow:0 20px 50px rgba(40,30,140,.08);font-family:'Nunito',sans-serif}
+    .mk-tab{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
+    .mk-tab th,.mk-tab td{padding:18px 14px;text-align:left;vertical-align:middle;font-size:.9rem;line-height:1.45;color:#3d3d55}
+    .mk-tab thead th:first-child{width:17%}
+    .mk-tab tbody th{font-weight:800;font-size:1rem;color:#16163a}
+    .mk-tab tbody tr:nth-child(even) th,.mk-tab tbody tr:nth-child(even) td{background:#f3f4ff}
+    .mk-tab tbody tr:nth-child(even) th{border-radius:14px 0 0 14px}
+    .mk-tab tbody tr:nth-child(even) td:last-child{border-radius:0 14px 14px 0}
+    .mk-app{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1rem;color:#16163a}
+    .mk-logo{flex:none;width:30px;height:30px;border-radius:9px;color:#fff;display:grid;place-items:center;font-weight:900;font-size:.9rem}
+    .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    @media (max-width:900px){
+      .mk-box{padding:0;background:transparent;box-shadow:none}
+      .mk-tab,.mk-tab tbody,.mk-tab tr,.mk-tab th,.mk-tab td{display:block;width:100%}
+      .mk-tab thead{display:none}
+      .mk-tab tbody tr{background:#fff;border-radius:20px;padding:4px 18px 10px;margin-bottom:14px;box-shadow:0 12px 30px rgba(40,30,140,.08)}
+      .mk-tab tbody tr:nth-child(even) th,.mk-tab tbody tr:nth-child(even) td{background:transparent;border-radius:0}
+      .mk-tab tbody th{padding:16px 0 6px;font-size:1.1rem}
+      .mk-tab td{padding:10px 0;border-top:1px solid #eeeef4}
+      .mk-tab td::before{content:attr(data-label);display:block;font-weight:800;font-size:.8rem;color:#3a4bf3;margin-bottom:2px}
+    }
   </style>
 </head>
 <body>
@@ -54,6 +77,7 @@
     <li><a href="#recursos">Recursos</a></li>
     <li><a href="#pausa">A pausa</a></li>
     <li><a href="#perfil">Descubra seu perfil</a></li>
+    <li><a href="#mercado">Mercado</a></li>
     <li><a href="#manifesto">Manifesto</a></li>
   </ul>
   <a href="https://www.figma.com/proto/t4V3Q1fQBGfcF3mvtid9Y1/zelu--Aplicativo-que-visa-transformar-a-rela%C3%A7%C3%A3o-da-Gen-Z-com-o-dinheiro-por-meio-do-Design-Gr%C3%A1fico?node-id=4563-3853&viewport=100%2C179%2C0.07&t=zwPw0MqmLmOMpMfO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4563%3A3853" target="_blank" rel="noopener" class="btn">Testar o app</a>
@@ -180,6 +204,70 @@
       <h3>No Android</h3>
       <ol><li>Abra o app no <b>Chrome</b></li><li>Toque no menu <b>⋮</b></li><li>Escolha <b>Instalar app</b></li></ol>
     </div>
+  </div>
+</div></section>
+
+<section id="mercado" class="orbs"><div class="wrap">
+  <div class="sh">
+    <div class="arrow"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div>
+    <h2 class="t">Análise de <span class="gt">concorrentes</span></h2>
+  </div>
+  <p class="lead">Comparativo entre os principais aplicativos de finanças pessoais do mercado, considerando posicionamento, canais de venda, preço, conteúdo e público-alvo.</p>
+  <div class="mk-box">
+    <table class="mk-tab">
+      <thead>
+        <tr>
+          <th scope="col"><span class="sr">Critério</span></th>
+          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#f97316">M</span>MoneyNote</span></th>
+          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#e0a800">G</span>Gastos</span></th>
+          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#1fbf7a">F</span>Flynow</span></th>
+          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#16163a">P</span>Pierre</span></th>
+          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#6c2bd9">M</span>Mobills</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Posicionamento da marca</th>
+          <td data-label="MoneyNote">Controle financeiro simples e manual.</td>
+          <td data-label="Gastos">Organização prática de despesas e receitas.</td>
+          <td data-label="Flynow">Planejamento e controle financeiro pessoal.</td>
+          <td data-label="Pierre">Gestão financeira automatizada com IA.</td>
+          <td data-label="Mobills">Plataforma completa de gestão financeira.</td>
+        </tr>
+        <tr>
+          <th scope="row">Ponto de venda</th>
+          <td data-label="MoneyNote">Google Play, App Store e site.</td>
+          <td data-label="Gastos">Google Play e site institucional.</td>
+          <td data-label="Flynow">Google Play, App Store e versão web.</td>
+          <td data-label="Pierre">Google Play, App Store, site e WhatsApp.</td>
+          <td data-label="Mobills">Google Play, App Store e versão web.</td>
+        </tr>
+        <tr>
+          <th scope="row">Preço</th>
+          <td data-label="MoneyNote">Gratuito, com compras opcionais.</td>
+          <td data-label="Gastos">Gratuito, com anúncios e compras internas.</td>
+          <td data-label="Flynow">Gratuito e Premium (a partir de R$ 9,90/mês na App Store).</td>
+          <td data-label="Pierre">Gratuito e planos pagos a partir de R$ 39/mês.</td>
+          <td data-label="Mobills">Gratuito e plano Premium pago.</td>
+        </tr>
+        <tr>
+          <th scope="row">Conteúdo abordado</th>
+          <td data-label="MoneyNote">Despesas, receitas, categorias e relatórios.</td>
+          <td data-label="Gastos">Gastos, receitas, gráficos e pagamentos recorrentes.</td>
+          <td data-label="Flynow">Orçamentos, metas, carteiras e estatísticas.</td>
+          <td data-label="Pierre">Open Finance, gastos, investimentos e análises com IA.</td>
+          <td data-label="Mobills">Gastos, receitas, cartões, metas e educação financeira.</td>
+        </tr>
+        <tr>
+          <th scope="row">Público-alvo</th>
+          <td data-label="MoneyNote">Pessoas e famílias que buscam simplicidade no controle financeiro.</td>
+          <td data-label="Gastos">Pessoas que desejam acompanhar seus gastos cotidianos.</td>
+          <td data-label="Flynow">Pessoas interessadas em planejamento e organização financeira.</td>
+          <td data-label="Pierre">Usuários interessados em automação e tecnologia financeira.</td>
+          <td data-label="Mobills">Pessoas que buscam uma gestão financeira mais completa.</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 </div></section>
 
