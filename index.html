@@ -54,7 +54,7 @@
     .mk-tab tbody tr:nth-child(even) th{border-radius:14px 0 0 14px}
     .mk-tab tbody tr:nth-child(even) td:last-child{border-radius:0 14px 14px 0}
     .mk-app{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1rem;color:#16163a}
-    .mk-logo{flex:none;width:30px;height:30px;border-radius:9px;color:#fff;display:grid;place-items:center;font-weight:900;font-size:.9rem}
+    .mk-logo{flex:none;width:32px;height:32px;border-radius:9px;object-fit:cover;border:1px solid #ececf3;background:#fff}
     .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
     @media (max-width:900px){
       .mk-box{padding:0;background:transparent;box-shadow:none}
@@ -64,7 +64,12 @@
       .mk-tab tbody tr:nth-child(even) th,.mk-tab tbody tr:nth-child(even) td{background:transparent;border-radius:0}
       .mk-tab tbody th{padding:16px 0 6px;font-size:1.1rem}
       .mk-tab td{padding:10px 0;border-top:1px solid #eeeef4}
-      .mk-tab td::before{content:attr(data-label);display:block;font-weight:800;font-size:.8rem;color:#3a4bf3;margin-bottom:2px}
+      .mk-tab td::before{content:attr(data-label);display:block;font-weight:800;font-size:.8rem;color:#3a4bf3;margin-bottom:4px;padding-left:28px;min-height:22px;line-height:22px;background:no-repeat left center/22px 22px}
+      .mk-tab td[data-label="MoneyNote"]::before{background-image:url(logo-moneynote.png)}
+      .mk-tab td[data-label="Gastos"]::before{background-image:url(logo-gastos.png)}
+      .mk-tab td[data-label="Flynow"]::before{background-image:url(logo-flynow.png)}
+      .mk-tab td[data-label="Pierre"]::before{background-image:url(logo-pierre.png)}
+      .mk-tab td[data-label="Mobills"]::before{background-image:url(logo-mobills.png)}
     }
   </style>
 </head>
@@ -218,11 +223,11 @@
       <thead>
         <tr>
           <th scope="col"><span class="sr">Critério</span></th>
-          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#f97316">M</span>MoneyNote</span></th>
-          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#e0a800">G</span>Gastos</span></th>
-          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#1fbf7a">F</span>Flynow</span></th>
-          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#16163a">P</span>Pierre</span></th>
-          <th scope="col"><span class="mk-app"><span class="mk-logo" style="background:#6c2bd9">M</span>Mobills</span></th>
+          <th scope="col"><span class="mk-app"><img src="logo-moneynote.png" alt="" class="mk-logo">MoneyNote</span></th>
+          <th scope="col"><span class="mk-app"><img src="logo-gastos.png" alt="" class="mk-logo">Gastos</span></th>
+          <th scope="col"><span class="mk-app"><img src="logo-flynow.png" alt="" class="mk-logo">Flynow</span></th>
+          <th scope="col"><span class="mk-app"><img src="logo-pierre.png" alt="" class="mk-logo">Pierre</span></th>
+          <th scope="col"><span class="mk-app"><img src="logo-mobills.png" alt="" class="mk-logo">Mobills</span></th>
         </tr>
       </thead>
       <tbody>
